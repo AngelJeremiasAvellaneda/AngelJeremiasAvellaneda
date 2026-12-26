@@ -1,0 +1,13 @@
+{
+  "title": "Language Mix",
+  "_comment": "Hand-authored. Values 0–100. Edit and push — the Charts workflow redraws the SVGs automatically.",
+  "axes": [
+    { "label": "Python",        "value": 80 },
+    { "label": "JavaScript",    "value": 75 },
+    { "label": "TypeScript",    "value": 68 },
+    { "label": "Kotlin",        "value": 70 },
+    { "label": "C#",            "value": 72 },
+    { "label": "Java",          "value": 65 },
+    { "label": "C++",           "value": 55 }
+  ]
+}

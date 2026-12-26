@@ -1,0 +1,10 @@
+{
+  "_comment": "List up to 6 pinned repos. 'repo' must match the exact GitHub repo name. 'description' and 'language' are optional overrides.",
+  "projects": [
+    {
+      "repo": "AngelJeremiasAvellaneda",
+      "description": "GitHub profile repository — the README you are reading right now.",
+      "language": "Markdown"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated, 0–100. Edit and push — the Charts workflow redraws the SVGs automatically.",
+  "axes": [
+    { "label": "Web Dev",         "value": 72 },
+    { "label": "Mobile / Android","value": 68 },
+    { "label": "XR / VR / MR",   "value": 70 },
+    { "label": "Game Dev",        "value": 65 },
+    { "label": "AI / ML",         "value": 60 },
+    { "label": "Cloud / DevOps",  "value": 58 },
+    { "label": "Infra / Systems", "value": 62 }
+  ]
+}
