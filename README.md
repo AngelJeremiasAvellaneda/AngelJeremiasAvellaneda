@@ -146,7 +146,7 @@ avellaneda@uc:~$ whoami
 
 **`Game Development`**
 - Unity · C# · 2D/3D
-- Mecánicas de juego
+- Mecánicas de juegos
 - Entornos interactivos
 - Modelado 3D · Blender
 
